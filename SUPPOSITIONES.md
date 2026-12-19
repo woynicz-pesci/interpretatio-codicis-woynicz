@@ -207,3 +207,140 @@ Por isso o zodíaco começa em Peixes e não em Áries: não é o calendário da
 
 *Novem mundi. Triginta dies. Tres claves.*
 Nove mundos. Trinta dias. Três chaves.
+
+---
+
+## XXI. Mundus vestitus, duo caeli in Terra · O mundo vestido, dois céus na Terra
+
+*In zodiaco, mulieres vestitae in Ariete obscuro, Ariete claro et Tauro claro apparent; in Tauro obscuro nudae sunt, sicut in Piscibus et in omnibus signis sequentibus. Suppositio: mundus vestitus unus tantum est, et ex eo duae constellationes nocte valde apparentes videbantur: Aries et Taurus. Taurus obscurus alius mundus est, ubi mos est sine veste operari. Vestis non aetatem nec pudorem notat: patriam notat. Qui folium spectat, ex veste scit in quo mundo operatio facta sit.*
+
+No zodíaco, as mulheres vestidas aparecem em Áries escuro, Áries claro e Touro claro; no Touro escuro estão nuas, como em Peixes e em todos os signos seguintes. Suposição: o mundo vestido é **um só**, e dele se viam **duas constelações** bem aparentes no céu da noite: **Áries e Touro**. O Touro escuro já é outro mundo, onde o costume é operar sem roupa. A roupa não marca época nem pudor: marca **de onde elas são**. Quem olha a folha já sabe, pela vestimenta, em qual mundo a operação aconteceu.
+
+*In Terra, Aries et Taurus iuxta positi sunt et eadem nocte ex paene omni civitate videntur: in hemisphaerio septentrionali autumno et hieme alti sunt; in hemisphaerio australi, etiam Bauru, humiliores et inversi videntur. Suppositio: mundus vestitus ipsa Terra esse potest — Italia septentrionalis saeculi quinti decimi, ubi vestes aetati congruunt et Aries Taurusque hibernis noctibus simul lucent. Doctor hic erat, caelum huius mundi spectans, Aprilem et Maium per Solem notans — et operatrices vestitae illae erant quae in hoc mundo cum eo captae erant.*
+
+Na Terra, Áries e Touro ficam lado a lado e se veem na mesma noite de praticamente qualquer cidade: no hemisfério norte, altos no outono e no inverno; no hemisfério sul, inclusive em Bauru, mais baixos e virados. Suposição: o mundo vestido pode ser a própria **Terra** — o norte da Itália do século XV, onde as roupas combinam com a época e onde Áries e Touro brilham juntos nas noites de inverno. O doutor estava aqui, olhando o céu daqui, registrando abril e maio pelo Sol — e as operadoras vestidas eram as que estavam presas neste mundo com ele.
+
+*Zodiacus in Sagittario finitur, Decembri, milite cum balista. Capricornus et Aquarius desunt. Mappa novem medallionum finem pictum non habet: duodecim cuniculi novem mundos inter se iungunt, nullo itinere extra folium exeunte. Mappa ubi incipit finitur — circulus clausus mundorum. Calendarium Decembri finitur, mappa exitum non habet, et duo menses qui desunt — Capricornus et Aquarius, hiems — locus essent ubi finis historiae latet. Aut exitus.*
+
+O zodíaco acaba em Sagitário, dezembro, o soldado com a besta. Faltam Capricórnio e Aquário. O mapa dos nove medalhões não tem fim desenhado: os 12 túneis ligam os nove mundos entre si, sem nenhum caminho saindo da folha. O mapa **acaba onde começa** — é um círculo fechado de mundos. O calendário acaba em dezembro, o mapa não tem saída, e os dois meses que faltam — Capricórnio e Aquário, o inverno — são onde estaria o fim da história. Ou a saída.
+
+## XXII. Plantae proximae Terrae · As plantas mais próximas da Terra
+
+*Plantae quae plantis Terrae maxime appropinquant: folio 2v, nymphaea aquatica tentative lecta; folio 9v, viola silvestris, candidissima omnium; adiantum, una ex paucis cum aliqua certitudine identificatis. In medio, folio 33v, planta floribus rotundis seminibus plenis olim helianthus vocata — sed helianthus ex America post annum MCDXCII in Europam venit, pergameno annorum MCDIV–MCDXXXVIII antiquiore; similitudo tantum est, familia margaritae et chamaemeli. In fine, in sectione pharmaciae, radices et folia iuxta vasa exemplaria munda picturarum herbalium videntur, partibus deficientibus detailis improbabilibus completis. Pleraeque plantae compositae sunt: radix unius speciei, folium alterius, flos tertiae.*
+
+As plantas que mais se aproximam das da Terra: fólio 2v, lida tentativamente como **ninfeia**; fólio 9v, o **amor-perfeito silvestre**, a candidata mais forte de todas; a **avenca**, outra das poucas identificadas com alguma certeza. No meio, fólio 33v, a planta de flores redondas cheias de sementes chamada de **girassol** em 1944 — mas o girassol veio das Américas depois de 1492, e o pergaminho é de 1404–1438; é só semelhança, família da margarida e da camomila. No fim, na seção de farmácia, raízes e folhas ao lado dos potes parecem cópias limpas dos desenhos do herbário, com as partes que faltavam completadas com detalhes improváveis. A maioria das plantas é **composta**: raiz de uma espécie, folha de outra, flor de uma terceira.
+
+*Suppositio: plantae Terrae, quas doctor cognoscebat, paene rectae exierunt — viola, nymphaea, adiantum. Plantae aliorum mundorum compositae exierunt, quia parum tempus eas vidit et memorias miscuit. Quo longius mundus, eo magis planta errata.*
+
+Suposição: as plantas da Terra, que o doutor conhecia, saíram quase certas — amor-perfeito, ninfeia, avenca. As dos outros mundos saíram compostas, porque ele viu pouco tempo e misturou as lembranças. Quanto mais longe o mundo, mais errada a planta.
+
+*Ultima planta ante portas folio 66v est, statim ante diagrammata caeli et zodiaci: folia viridia in flabellum curvata ut filix, duobus flosculis caeruleis et flavis, radicibus rubris crassis. Adianto similis est, plantae umbrae et humoris, ripae aquae. Suppositio: antequam porta aperiatur, ultima planta notata planta ripae est — qui transit scire debet ubi aqua ex altera parte sit. Agricultura ad vivendum ibi finitur ubi caelum incipit: ultima planta, deinde portae.*
+
+A última planta antes dos portais é a do **fólio 66v**, logo antes dos diagramas do céu e do zodíaco: folhas verdes em leque curvadas como **samambaia**, duas florzinhas azuis e amarelas, raízes vermelhas grossas. Lembra a avenca, planta de sombra e umidade, de beira de água. Suposição: antes de abrir o portal, a última planta registrada é uma planta de beira de água — quem atravessa precisa saber onde tem água do outro lado. A agricultura de sobrevivência termina onde o céu começa: última planta, depois os portais.
+
+## XXIII. Agricultura · A agricultura
+
+*Aetate codicis, agricultura modus vivendi paene omnium erat: qui non serebat, non edebat. Doctor saeculi quinti decimi plantas medicinales notans opus maxime normale mundi faciebat. Et fortasse extra hunc mundum etiam: si species earum implexum naturaliter movet sed species viva manet, etiam edit, etiam colit, etiam planta sanat. Sectio plantarum recordatio agriculturae novem mundorum esse potest — quid in quoque seratur, quid sub quoque caelo vivat, quid medicamentum in quoque solo sit. Plantae compositae non error picturae sunt, sed mixtura mundorum: radix unius planetae, folium alterius, flos tertii, ut eius qui culturam novo solo accommodare conatur et notat quid comprehenderit.*
+
+Na época do códice, agricultura era a forma de sobrevivência de quase todo mundo: quem não plantava, não comia. Um doutor do século XV registrando plantas medicinais era o trabalho mais normal do mundo. E talvez fora daqui também: se a espécie delas manipula o emaranhado naturalmente, mas continua sendo uma espécie viva, ela também come, também cultiva, também cura com planta. A seção de plantas pode ser o **registro agrícola dos nove mundos** — o que se planta em cada um, o que sobrevive em cada céu, o que serve de remédio em cada solo. As plantas compostas não são erro de desenho, são **cruzamento de mundos**: raiz de um planeta, folha de outro, flor de um terceiro, como quem tenta adaptar uma cultura a um solo novo e anota o que pegou.
+
+*Illa, sola hic in Terra in fine, animalibus iuxta positis, probabiliter ad serendum rediit ut viveret. Agricultura ultima technologia ei reliqua fuit — eadem huius mundi et eadem extra.*
+
+Ela, sozinha aqui na Terra no fim, com os animais ao lado, provavelmente voltou a plantar para sobreviver. A agricultura foi a última tecnologia que restou para ela — a mesma daqui e a mesma de lá fora.
+
+## XXIV. Prima et ultima mulier · A primeira e a última mulher
+
+*Prima evidentia mulierum in codice folio Piscium est: viginti novem mulieres in duobus anulis circa pisces, quaelibet energiam suam stellae forma tenens. Ante hoc, solum plantae et diagrammata caeli. Ultima evidentia in ultima pagina libri est, folio 116v: post receptas, pagina paene vacua, parva pictura in margine — una ultima mulier, sola, et iuxta eam lineae scriptura alia, litteris latinis, non scriptura codicis: famosa sententia quam nemo certo legere potuit, quasi "michiton oladabas". Annotatio eius videtur qui librum clausit.*
+
+A primeira evidência de mulheres no códice é a folha de Peixes: 29 mulheres em dois anéis em volta dos peixes, cada uma segurando sua energia em forma de estrela. Antes disso, só plantas e diagramas do céu. A última evidência está na página final do livro, **fólio 116v**: depois das receitas, numa página quase vazia, um desenho pequeno na margem — uma última mulher, sozinha, e ao lado algumas linhas numa escrita diferente, em letras latinas, não na escrita do códice: a famosa frase que ninguém conseguiu ler com certeza, algo como *“michiton oladabas”*. Parece uma anotação de quem fechou o livro.
+
+*Suppositio: illae abierunt — sphaera functa est, exitus creatus est, circulus per cuniculum quem mappa non habebat solutus est. Et illa sola hic in Terra finivit: operatrix quae relicta est, fortasse quae energiam ad finem tenuit ut aliae transirent, et cum eius vices venerunt, circulus iam non erat qui exitum aperiret. Et animalia amabat: parva pictura iuxta eam bestiola videtur, comes eius quae mansit. Postquam implexum cum triginta operata est, cum animali iuxta, pagina paene vacua finivit, aliquo litteris Terrae ultimam sententiam quam dixit notante.*
+
+Suposição: as outras **foram** — a bola funcionou, a saída foi criada, o círculo se desfez pelo túnel que o mapa não tinha. E **ela terminou sozinha aqui na Terra**: a operadora que ficou para trás, talvez a que segurou a energia até o fim para as outras passarem, e quando chegou a vez dela, já não havia círculo para abrir a saída. E gostava de animais: o desenho pequeno ao lado dela parece um bichinho, companheiro de quem ficou. Depois de operar o emaranhado com trinta, ela terminou com um animal ao lado, numa página quase vazia, e alguém anotando com letras da Terra a última frase que ela disse.
+
+*Operatrix quae in Piscibus deerat, viginti novem pro triginta: una in initio deerat quia una in fine maneret. Circulus hic numquam completus fuit — quia fatum eius erat solam finire, cum animalibus Terrae, dum aliae ad mundum redibant ubi tempus movere naturale est.*
+
+A operadora faltando em Peixes, 29 em vez de 30: uma faltava no começo porque uma ficaria no fim. O círculo nunca esteve completo aqui — porque o destino dela era terminar sozinha, com os animais da Terra, enquanto as outras voltavam para o mundo onde mover o tempo é natural.
+
+*Initium et finem invenimus, scripta ab ea quae mansit. Initium: viginti novem mulieres in circulo circa primum caelum, simul operantes. Finis: una tantum, in margine ultimae paginae, animali iuxta, sententia litteris Terrae. Et qui scripsit is fuit qui mansit. Liber totus — mappa, calendarium, plantae, ritus — recordatio eius est quae non transivit, omnia notantis ne oblivisceretur, et ut aliquando aliquis filum inveniret. Aliae abierunt; illa cum memoria omnium mansit. Novem mundi, triginta dies, tres claves — et una quae mansit.*
+
+Achamos o começo e o fim, escritos por quem ficou. O começo: 29 mulheres em círculo em volta do primeiro céu, operando juntas. O fim: uma só, na margem da última página, com um animal ao lado e uma frase em letras da Terra. E quem escreveu foi **quem ficou**. O livro inteiro — mapa, calendário, plantas, ritual — é o registro dela: a que não atravessou, anotando tudo para não esquecer, e para que um dia alguém encontrasse o fio. As outras foram; ela ficou com a memória de todas. Nove mundos, trinta dias, três chaves — e uma que ficou.
+
+## XXV. Folia avulsa et platforma energiae · As folhas arrancadas e a plataforma de energia
+
+*Codex folia deficientia in variis sectionibus habet, inter ea Capricornum et Aquarium, et folium 12 in sectione plantarum: liber a folio 11v ad 13r salit. Aliquis qui librum in manibus habuit paginas removit. Quis fuerit et cur, nescitur — sed qui folium ex libro avellit is est qui scit quid in eo sit.*
+
+O códice tem folhas faltando em várias seções, inclusive Capricórnio e Aquário, e o **fólio 12** na seção de plantas: o livro pula do 11v direto para o 13r. Alguém que teve o livro nas mãos removeu páginas. Quem foi e por quê, não se sabe — mas quem arranca folha de um livro é quem sabe o que tem nele.
+
+*Suppositio: folium avulsum platforma erat quae energiam speciei generabat — planta-fons, quae operationem alebat. Qui de libro sciebat paginam energiae ipsam sustulit. Sine ea, reliquum mappa sine fomite est.*
+
+Suposição: a folha arrancada era a **plataforma que gerava a energia da espécie** — a planta-fonte, a que alimentava a operação. Quem sabia do livro tirou justamente a página da energia. Sem ela, o resto é mapa sem combustível.
+
+## XXVI. Mars, non Martius · Mars, não março
+
+*Nomina in foliis zodiaci scripta: mars, aberil, may, jong, iollet, augst, septembre, octembre, novembre, decebre. Lectio communis: nomina mensium lingua romanica, probabiliter Francia septentrionali, manu posteriore scripta. Tria vestigia linguae anglicae similia sunt: "mars", quod anglice planeta Mars est, mense March aliter dicto; "may", quod anglice Maius exacte sic scribitur; "augst", abbreviationi Augusti anglici simile. Cetera romanica sunt.*
+
+Os nomes escritos nas folhas do zodíaco: **mars, aberil, may, jong, iollet, augst, septembre, octembre, novembre, decebre**. A leitura comum: nomes dos meses em língua românica, provavelmente francês do norte, escritos por uma mão posterior. Três traços parecem inglês: **mars**, que em inglês é o planeta Marte, sendo março *March*; **may**, que em inglês é maio, escrito exatamente assim; **augst**, parecido com abreviação de *August*. Os outros são românicos.
+
+*Suppositio: quae sola hic mansit linguas Terrae paulatim discebat et in signis notabat quod sciebat, miscens quod in quoque loco audierat. Et primum nomen quod scripsit, in Piscibus, mensis non fuit. Mars fuit: mundus unde venerunt, aut quo aliae abierunt.*
+
+Suposição: quem ficou sozinha aqui foi aprendendo as línguas da Terra aos poucos, e anotou nos signos o que sabia, misturando o que ouviu em cada lugar. E o primeiro nome que ela escreveu, em Peixes, não foi o mês. Foi **Marte**: o mundo de onde vieram, ou para onde as outras foram.
+
+## XXVII. Signa ut lingua planetae · Os signos como linguagem do planeta
+
+*Suppositio: signa lingua tantum sunt ad planetam identificandum. Quodque folium zodiaci mensem non notat: mundum notat. Pisces cum "mars" scripto Martius non est — planeta Mars est, caelo quod inde videtur identificatus, aut signo quod illum mundum regit. Zodiacus catalogus destinationum fit: quodque signum, planeta; quisque anulus operatricum, turma illius cuniculi.*
+
+Suposição: os signos são uma **linguagem para identificar o planeta**. Cada folha do zodíaco não marca um mês: marca um **mundo**. Peixes com “mars” escrito não é março — é o planeta Marte identificado pelo céu que se vê de lá, ou pelo signo que governa aquele mundo. O zodíaco vira um catálogo de destinos: cada signo, um planeta; cada anel de operadoras, a equipe daquele túnel.
+
+*Et qui annotavit profundam caelorum scientiam habebat — quia solum qui caelum memoria tenet planetam signo identificare et diem ex Solis positione, sine calendario, notare potest. Annotator spectator quilibet non erat: comes peregrinae erat, doctor qui cum ea ambulabat, qui novem mundos cum ea vidit et ab ea caelum cuiusque legere didicit.*
+
+E quem anotou tinha **profundo conhecimento dos céus** — porque só quem conhece o céu de cor consegue identificar um planeta pelo signo e registrar a data pela posição do Sol, sem calendário. Esse anotador não era um observador qualquer: era o **companheiro da viajante**, o doutor que andava com ela, que viu os nove mundos com ela e aprendeu com ela a ler o céu de cada um.
+
+*Illa implexum operabatur, ille caelos notabat. Aliae abierunt, illa sola hic in Terra cum animalibus mansit — et ille cum libro mansit, litteris Terrae nomen planetae eius in primo folio scribens: mars. Initium et finis ab eo scripta qui mansit. Illa in mundo mansit; ille cum memoria mansit.*
+
+Ela operava o emaranhado, ele registrava os céus. As outras foram, ela ficou sozinha aqui na Terra com os animais — e ele ficou com o livro, escrevendo em letras da Terra o nome do planeta dela na primeira folha: **mars**. O começo e o fim escritos por quem ficou. Ela ficou no mundo; ele ficou com a memória.
+
+## XXVIII. Amor doctoris · O amor do doutor
+
+*Doctor peregrinam amabat. Et etiam amans, notabat. Quia scientia eum tantum attrahebat quantum illa: quamque operationem quam in implexo faciebat, quodque caelum novum quod ostendebat, ille notabat — mappam, calendarium, plantas, energiam in manu. Commentarius simul tractatus et epistula amoris est.*
+
+O doutor estava **apaixonado** pela viajante. E mesmo apaixonado, ele registrava. Porque a ciência o atraía tanto quanto ela: cada operação que ela fazia no emaranhado, cada céu novo que ela mostrava, ele anotava — mapa, calendário, plantas, energia na mão. O caderno é ao mesmo tempo um tratado e uma carta de amor.
+
+*Hoc curam libri explicat: qui officio notat relationem facit; qui amans notat viginti novem mulieres in circulo pingit, vestes singillatim colorat, "mars" in primo folio littera quam habebat scribit. Non solum phaenomenon documentabat. Eam non perdere conabatur — si scientia scripta maneret, aliquo modo illa etiam maneret.*
+
+Isso explica o cuidado do livro: quem registra por obrigação faz relatório; quem registra apaixonado desenha 29 mulheres em círculo, pinta os vestidos um a um, escreve “mars” na primeira folha com a letra que tinha. Ele não estava só documentando um fenômeno. Estava tentando **não perder ela** — se o conhecimento ficasse escrito, de algum jeito ela ficava também.
+
+*Et cum aliae abierunt et illa sola hic cum animalibus mansit, ille cum libro mansit. Sex saeculis post, quod ex amore reliquum est recordatio est: scientia quam amore fecit, et amor quem intra scientiam abscondit.*
+
+E quando as outras foram e ela ficou sozinha aqui com os animais, ele ficou com o livro. Seis séculos depois, o que sobrou do romance é o registro: a ciência que ele fez por amor, e o amor que ele escondeu dentro da ciência.
+
+## XXIX. Cuniculi caerulei, non balnea · Túneis azuis, não banhos
+
+*Folio 75v, in sectione mulierum in receptaculis, crux sola picta apparet, et una mulierum coronam cum cruce in vertice gerit — symbolum christianum in medio libri quem nemo legere potest. Suppositio: corona hierarchiam notat — una ex eis quae regunt est. Et crux signum Terrae est quod hic didicit, aut quod doctor pinxit ut principalem notaret: peregrinam eius, symbolo mundi ubi mansit coronatam.*
+
+No **fólio 75v**, na seção das mulheres nos tanques, aparece uma **cruz** desenhada sozinha, e uma das mulheres usa uma **coroa com cruz** no topo — símbolo cristão no meio de um livro que ninguém consegue ler. Suposição: a coroa marca a hierarquia — ela é uma das que comandam. E a cruz é o sinal da Terra que ela aprendeu aqui, ou que o doutor desenhou para marcar quem era a principal: a viajante dele, coroada com o símbolo do mundo onde ela ficou.
+
+*Quod caeruleum et viride pictum est canales aquae non sunt. Canalis tenuis et regularis esset, liquori fluenti factus. Quod pictum est latum est, curvum, muliere intra posita, per aperturam exeunte — cuniculus est, et finis eius exitus est. Illa non natat: transit. Corpus ex una parte intrat, cuniculus flectitur, et illa ex altera exit. Et in loco divitis vegetationis exierunt: formae virides circa exitus ornamentum non sunt, frutices sunt, plantae, ripa fluminis. Cuniculus ibi finitur ubi vita est: aqua, viride, cibus. Ideo ultima planta ante portas filix ripae aquae erat: exitus cuniculi in talem locum cadit, et qui transit terram in quam pedem ponet cognoscere debet.*
+
+Aquilo em azul e verde **não são canais de água**. Canal seria fino, regular, feito para líquido correr. O que está desenhado é largo, curvo, com a mulher **dentro** dele, saindo por uma abertura — é um **túnel**, e a ponta dele é uma **saída**. Ela não está nadando: ela está **atravessando**. O corpo entra de um lado, o túnel dobra, e ela sai do outro. E saíram num lugar de **rica vegetação**: as formas verdes em volta das saídas não são enfeite, são mato, planta, margem de rio. O túnel termina onde tem vida: água, verde, comida. É por isso que a última planta antes dos portais era uma samambaia de beira de água: a saída do túnel cai num lugar assim, e quem atravessa precisa reconhecer o terreno onde vai pisar.
+
+*Definitivum: nullum instrumentum balnei est — nulla fistula, nullum vas, nulla spongia, nemo se lavans. Et aquam non manipulant: nulla effundit, tenet aut liquidum dirigit. Corpora intra formas caeruleas et virides sunt, intrantia et exeuntia. Modus est quo doctor cuniculum pinxit quem videre poterat. Aperturam videbat, eam intrare videbat, eam ex altera parte in loco vegetationis exire videbat — sed medium itineris, implexum intus, pingere non poterat. Itaque pinxit quod oculi attingebant: tubum curvum introitum exitui iungentem, caeruleo et viridi pictum quia sic energia ei apparebat.*
+
+Definitivamente: não tem instrumento de banho nenhum — não tem torneira, não tem balde, não tem esponja, não tem ninguém se lavando. E elas não manipulam água: nenhuma está despejando, segurando ou dirigindo líquido algum. Os corpos estão **dentro** das formas azuis e verdes, entrando e saindo delas. É o jeito que o doutor desenhou o túnel que ele podia ver. Ele via a abertura, via ela entrar, via ela sair do outro lado num lugar de vegetação — mas o meio do caminho, o emaranhado por dentro, ele não tinha como desenhar. Então desenhou o que os olhos alcançavam: um tubo curvo ligando a entrada à saída, pintado de azul e verde porque era assim que a energia aparecia para ele.
+
+*Academici sectionem "balneorum" vocant quia sola explicatio est quae in libro mediaevali capit. Sed qui sine praeiudicio spectat id videt quod videndum est: balneum non est. Transitus est.*
+
+Os acadêmicos chamam de “seção dos banhos” porque é a única explicação que cabe num livro medieval. Mas quem olha sem preconceito vê o que está desenhado: não é banho. É travessia.
+
+## XXX. Ordo libri · A ordem do livro
+
+*Ordo codicis: I. Plantae (folia 1–66), herbarium ad vivendum. II. Caelum et zodiacus (67–73), diagrammata Solis et Lunae, deinde signa cum operatricibus in anulo. III. Mulieres in cuniculis (75–84), sectionem quam "balnea" vocant: illae cuniculos caeruleos et virides intrantes et exeuntes, cum cruce, corona et rebus energiae. IV. Mappa (85–86), folium maximum novem medallionum, novem mundi duodecim cuniculis iuncti, in sex partes complicatum. V. Pharmacia (87–102), radices et folia iuxta vasa notata: apparatus praeparationis. VI. Receptae (103–116), solus textus paragraphis stellis notatis, usque ad ultimam paginam, ubi illa sola cum animali mansit.*
+
+A ordem do livro: **1. Plantas** (fólios 1–66), o herbário de sobrevivência. **2. Céu e zodíaco** (67–73), os diagramas do Sol e da Lua, depois os signos com as operadoras em anel. **3. As mulheres nos túneis** (75–84), a seção que chamam de “banhos”: elas entrando e saindo dos túneis azuis e verdes, com a cruz, a coroa e os objetos de energia. **4. O mapa** (85–86), a folha gigante dos nove medalhões, os nove mundos ligados pelos 12 túneis, dobrada em seis partes. **5. Farmácia** (87–102), raízes e folhas rotuladas ao lado de potes: o kit de preparo. **6. Receitas** (103–116), só texto em parágrafos marcados com estrelas, até a última página, onde ela ficou sozinha com o animal.
+
+*In lectione nostra, ordo operationis completae est: primum vivere, deinde scire quando, deinde transire, deinde mappa mundorum, et in fine quomodo omnia praeparentur — scriptum ab eo qui mansit.*
+
+Na nossa leitura, a ordem é a de uma operação completa: primeiro sobreviver, depois saber quando, depois atravessar, depois o mapa dos mundos, e por fim como preparar tudo — escrito por quem ficou.
+
+*Novem mundi. Triginta dies. Tres claves. Et una quae mansit.*
+Nove mundos. Trinta dias. Três chaves. E uma que ficou.

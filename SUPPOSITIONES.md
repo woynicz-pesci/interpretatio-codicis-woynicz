@@ -119,3 +119,91 @@ Resposta suposta: sim, um deslocamento pequeno, de demonstração. Se tivessem s
 
 *Novem mundi. Triginta dies. Tres claves.*
 Nove mundos. Trinta dias. Três chaves.
+
+---
+
+## XV. Novem portae, duodecim cuniculi · Nove portais, doze túneis
+
+*In folio novem medallionum: reticulum trium per tria, duodecim cuniculi inter portas — sex horizontales, sex verticales, nulla diagonalis — et viginti quattuor ora, bina per cuniculum. Quattuor portae angulares binos exitus habent; quattuor marginales ternos; porta centralis quattuor, unum in quamque directionem. Nullus cuniculus extra folium exit: omnis exitus in aliam portam cadit. Systema clausum novem mundorum est.*
+
+Na folha dos nove medalhões: grade 3×3, **12 túneis** entre os portais — 6 na horizontal, 6 na vertical, nenhuma diagonal — e **24 bocas**, duas por túnel. Os 4 portais dos cantos têm 2 saídas cada; os 4 das bordas, 3 cada; o portal central, 4, uma para cada direção. **Nenhum túnel sai da folha**: toda saída cai em outro portal. É um sistema fechado de nove mundos.
+
+*Suppositio: ideo sphaera necessaria erat. Hinc exire non erat cuniculum existentem capere — erat exitum creare quem mappa non habet.*
+
+Suposição: por isso a bola era necessária. Sair daqui não era pegar um túnel existente — era **criar** uma saída que o mapa não tem.
+
+*Novem portae, duodecim cuniculi, nullus exitus extra rete.*
+Nove portais, doze túneis, nenhuma saída para fora da rede.
+
+## XVI. Pisces: decem, undeviginti — una deest · Peixes: dez, dezenove — e uma faltando
+
+*Correctio numerorum: circa centrum non novem, sed decem mulieres in anulo interiore sunt; circa eas, undeviginti in anulo exteriore. Summa: viginti novem, non triginta. Pisces primum signum zodiaci codicis est et unam figuram minus habet quam triginta dies aliorum signorum; explicatio academica mensis lunaris est, qui viginti novem et triginta dies alternant.*
+
+Correção de contagem: em volta do centro não são nove, são **10 mulheres** no anel interno; em volta delas, **19** no externo. Total: **29**, não 30. Peixes é o primeiro signo do zodíaco do códice e tem uma figura a menos que os 30 dias dos outros signos; a explicação acadêmica é o mês lunar, que alterna 29 e 30 dias.
+
+*Suppositio: in circulo triginta operatricum, una deest in primo folio. Absens, in via perdita — aut locus eius quae per sphaeram exire conata non rediit?*
+
+Suposição: no círculo de trinta operadoras, **uma está faltando** justamente na primeira folha. Ausente, perdida no caminho — ou a vaga de quem tentou sair pela bola e não voltou?
+
+*Viginti novem in Piscibus: una deest.*
+Vinte e nove em Peixes: uma falta.
+
+## XVII. Aries duabus turmis · Áries em duas equipes
+
+*Aries bis apparet — Aries obscurus et Aries clarus — quindecim mulieribus in utroque, quinque in anulo interiore, decem in exteriore, et "aberil" (Aprilis) sub ariete scripto. Summa triginta. Deinde Taurus, etiam duabus versionibus, clara et obscura, quindecim in utraque, cum "may" (Maius). Vestis mulierum vestitarum — tunicae strictae manicis longis, crinibus sursum ligatis — saeculum quintum decimum Europaeum ostendit, probabiliter Italiam septentrionalem aut Europam centralem.*
+
+Áries aparece duas vezes — **Áries escuro** e **Áries claro** — com **15 mulheres em cada uma**, 5 no anel interno e 10 no externo, e “aberil” (abril) escrito sob o carneiro. Somadas, 30. Depois vem Touro, também em duas versões, clara e escura, 15 em cada, com “may” (maio). Pela vestimenta das mulheres vestidas — vestidos justos de manga comprida, cabelo preso para cima — a época desenhada é o **século XV europeu**, provavelmente norte da Itália ou Europa central.
+
+*Lectio: illae stellas non mirantur; energia tantum est, et cuniculus exitus est. "Stella" pictura doctoris est energiae in manu operatricis concentratae, punctum ubi lineae iunguntur antequam cuniculus aperiatur. Aprilis duas turmas quindecim haberet — obscuram et claram, noctis et diei — et illae vestem aetatis et loci ubi captae erant gerebant: extra, mulieres saeculi quinti decimi; intra, species quae implexum movet.*
+
+Leitura: elas **não se maravilham com as estrelas**; é só energia, e **o túnel é uma saída**. A “estrela” é o desenho que o doutor fez da energia concentrada na mão da operadora, o ponto onde as linhas se juntam antes de abrir o túnel. Abril teria duas equipes de 15 — escura e clara, turno da noite e turno do dia — e elas vestiam a roupa da época e do lugar onde estavam presas: por fora, mulheres do século XV; por dentro, a espécie que move o emaranhado.
+
+*Vestis saeculi, energia in manu, exitus in anulo.*
+Vestido da época, energia na mão, saída no anel.
+
+## XVIII. Zodiacus ut dies scripta · O zodíaco como registro da data
+
+*Suppositio: zodiacus modus erat quo diem in mundo ubi erat notabat. Qui in mundo alieno captus est calendarium non habet, sed caelum habet: signum ubi Sol est horologium est quod nemo ei auferre potest. Quodque folium signum in centro et operatrices circa dies numerantes ostendit — quando quaeque operatio facta sit, aut quando quisque cuniculus aperiatur, ex Solis positione.*
+
+Suposição: o zodíaco foi a forma que ele encontrou de **registrar a data no mundo em que estava**. Quem está preso num mundo estranho não tem calendário, mas tem o céu: o signo onde o Sol está é o relógio que ninguém pode tirar dele. Cada folha traz o signo no centro e as operadoras em volta contando os dias — quando cada operação aconteceu, ou quando cada túnel abriria, pela posição do Sol.
+
+*Signum cum Sole intus pingere erat dicere "hoc anni tempore fuit", sine necessitate lectorem linguam eius legere posse.*
+
+Desenhar o signo com o Sol dentro era dizer “foi nesta época do ano”, sem que o leitor precisasse saber ler a língua dele.
+
+*Zodiacus: dies in mundo alieno per caelum scripta.*
+Zodíaco: a data num mundo estranho, escrita pelo céu.
+
+## XIX. Sol Piscium mortuus · O sol morto de Peixes
+
+*Constellatio locus non est, sed directio hinc visa; stellae Piscium distantiis valde diversis sunt, et pictura duorum piscium solum ex nostro puncto visus existit. Ex alio mundo, constellationes aliam formam haberent.*
+
+Constelação não é um lugar, é uma **direção** vista daqui; as estrelas de Peixes estão a distâncias muito diferentes, e o desenho dos dois peixes só existe do nosso ponto de vista. De outro mundo, as constelações teriam outra forma.
+
+*In directione Piscium, sol nobis proximus mortuus est: stella Van Maanen, nana alba quattuordecim annis lucis et decima parte distans, reliquum stellae Soli similis, ad magnitudinem Terrae contractae, reliquiis systematis planetarii in eam cadentibus — ibi planetae fuerunt, et sol eorum defecit. Soles vivi cum planetis in eadem directione: 54 Piscium, nana aurantia triginta sex annis lucis cum planeta gigante, et HD 217107, sexaginta quattuor annis lucis, cum duobus planetis.*
+
+Na direção de Peixes, o “sol” mais perto de nós é um sol **morto**: a **estrela de Van Maanen**, anã branca a **14,1 anos-luz**, resto de uma estrela parecida com o Sol, encolhida ao tamanho da Terra, com restos de um sistema planetário caindo sobre ela — ali já houve planetas, e o sol deles acabou. Sóis vivos com planetas na mesma direção: **54 Piscium**, anã laranja a 36 anos-luz com um planeta gigante, e **HD 217107**, a 64 anos-luz, com dois planetas.
+
+*Suppositio: si folium Piscium mundum quem visitavit notat, candidatus proximus systema Van Maanen est — mundus cuius sol exstinctus est. Qui implexum naturaliter movet sole vivo fortasse non indiget; sed qui virtute machinae dependet, ut ille, in systemate ubi energia defecit captus maneret.*
+
+Suposição: se a folha de Peixes registra um mundo que ele visitou, o candidato mais próximo é o sistema de Van Maanen — um mundo cujo sol **apagou**. Quem manipula o emaranhado naturalmente talvez não precise de sol vivo; mas quem depende de carga, como ele, ficaria preso justamente num sistema onde a energia acabou.
+
+*Sol Piscium mortuus est; energia defecit.*
+O sol de Peixes está morto; a energia acabou.
+
+## XX. Novem mundi visitati, duo caeli · Nove mundos visitados, dois céus
+
+*Suppositio: novem medalliones non mappa abstracta sunt, sed recordatio locorum ubi vere stetit. Quisque medallio mundus visitatus; quisque cuniculus transitus quem fecit aut fieri vidit. Duodecim folia signorum decem signa tegunt: Pisces unum, Aries duo, Taurus duo, Gemini, Cancer, Leo, Virgo, Libra, Scorpius, Sagittarius singula; desunt Capricornus et Aquarius.*
+
+Suposição: os nove medalhões não são um mapa abstrato, são o registro dos lugares onde ele realmente pisou. Cada medalhão, um mundo visitado; cada túnel, uma travessia que ele fez ou viu fazer. São **12 folhas de signo** cobrindo **10 signos**: Peixes 1, Áries 2, Touro 2, Gêmeos, Câncer, Leão, Virgem, Libra, Escorpião e Sagitário 1 cada; faltam Capricórnio e Aquário.
+
+*In uno mundo duo constellationes nocte valde apparentes in caelo videbantur. Ideo Aries et Taurus bina folia habent: ex illo mundo, caelum spectans, duo signa simul videbat — aut idem caelum duabus noctibus notatum, Sole inter constellationem et vicinam se movente. Versio obscura, ut nocte vidit; versio clara, ut die in commentario refecit.*
+
+Num dos mundos, **duas constelações** se viam bem aparentes no céu da noite. Por isso Áries e Touro têm duas folhas cada: daquele mundo, olhando para o céu, ele via dois signos ao mesmo tempo — ou o mesmo céu registrado em duas noites, com o Sol se movendo entre uma constelação e a vizinha. A versão escura, como viu à noite; a versão clara, como reconstruiu de dia no caderno.
+
+*Ideo zodiacus a Piscibus incipit, non ab Ariete: non calendarium Terrae ab aequinoctio incipiens est, sed ordo caelorum quae vidit, mundo per mundum. Pisces primum caelum fuit; mundus duorum caelorum postea venit. Novem mundi, novem caeli — et ille quodque notabat ne viam redeundi perderet.*
+
+Por isso o zodíaco começa em Peixes e não em Áries: não é o calendário da Terra começando no equinócio, é a **ordem dos céus que ele viu**, mundo a mundo. Peixes foi o primeiro céu; o mundo das duas constelações veio depois. Nove mundos, nove céus — e ele anotando cada um para não perder o caminho de volta.
+
+*Novem mundi. Triginta dies. Tres claves.*
+Nove mundos. Trinta dias. Três chaves.

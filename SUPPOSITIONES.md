@@ -344,3 +344,44 @@ Na nossa leitura, a ordem é a de uma operação completa: primeiro sobreviver, 
 
 *Novem mundi. Triginta dies. Tres claves. Et una quae mansit.*
 Nove mundos. Trinta dias. Três chaves. E uma que ficou.
+## XXXI. Administratores, non angeli · Os administradores, não anjos
+
+*Liber Picatrix, saeculo undecimo scriptus et in Europam saeculi quinti decimi translatus, cuique planetae potentiam spiritualem quae eum regit tribuit, nomine et hierarchia: Saturni potentia Barīmās vocatur, Martis Daghdiyūs, utraque cum spiritibus subordinatis. Agrippa postea septem mundi rectores ordinavit: Samael Martem regit, Cassiel Saturnum. Nulla autem species planetas aut lunas eorum administrans describitur — et lunae Saturni nemini ante telescopium, ab anno 1610, visae erant.*
+
+O **Picatrix** (século XI, traduzido para latim e circulando na Europa do século XV) diz que cada planeta tem uma **potência espiritual que o governa**, com nome e hierarquia: a de Saturno se chama **Barīmās**, a de Marte **Daghdiyūs**, ambas com espíritos subordinados. Depois, Agrippa (1533) organizou os sete governadores do mundo: **Samael governa Marte, Cassiel governa Saturno**. Mas nenhum livro da época fala de uma espécie administrando esses planetas ou as luas deles — e as luas de Saturno ninguém conhecia antes do telescópio, a partir de 1610.
+
+*Suppositio: angelos ignorando et munus tantum spectando, descriptio operatio est. Quisque planeta tres gradus habet — rectorem maiorem, intelligentiam exsequentem, vim brutam opus physicum facientem — et in vicibus regnant, quisque 354 annos et 4 menses. Saturnus vis retentiva est: motus ligat, secreta custodit, aquas placat; ei agricultura, metallorum extractio, aedificatio et loca subterranea pertinent. Mars vis attractiva est: attrahit, secat, calorem generat.*
+
+Suposição: ignorando os anjos e olhando só a **função**, a descrição é de uma operação. Cada planeta tem três escalões — um governador maior, uma inteligência que executa e uma força bruta que faz o trabalho físico — e eles governam em **turnos**, cada um reinando **354 anos e 4 meses**. Saturno é a **força retentiva**: amarra movimentos, guarda segredos, acalma as águas; a ele pertencem agricultura, extração de minerais, construção e lugares subterrâneos. Marte é a **força atrativa**: atrai, corta e gera calor.
+
+*Qui technologiam non noverant angelos vocaverunt. Sed descriptio operis descriptio operatricum est: motum ligare cuniculum claudere est; vis attractiva per implexum trahere est; agricultura et loca subterranea sunt ubi exitus cuniculorum cadebant, in divite vegetatione. Non spiritus videbant. Speciem operantem videbant et nomen angeli dederunt, quia solum nomen erat quod habebant.*
+
+Quem não conhecia a tecnologia chamou de anjo. Mas a descrição do trabalho é a descrição de **operadores**: amarrar movimento é fechar túnel; força atrativa é puxar pelo emaranhado; agricultura e lugares subterrâneos é exatamente onde as saídas dos túneis caíam, na vegetação rica. Eles não viam espíritos. Viam a espécie trabalhando e deram nome de anjo porque era o único nome que tinham.
+
+## XXXII. Terra in centro, Mars visibilis · A Terra no centro, Marte visível
+
+*In folio novem medallionum, medallio quod Terrae proximum est centrale est, maximum omnium: solum picturam urbis habet — moenia, aedificia, castellum in medio — et solum ad quattuor partes iungitur, septentrionem, meridiem, orientem, occidentem. Si doctor mappam ex loco ubi stabat pinxit, Terram in centro posuit, sicut omnis mappa mediaevalis facit: centrum locus est ubi pictor stat.*
+
+Na folha dos nove medalhões, o medalhão que mais se aproxima da **Terra é o do centro**, o maior de todos: é o único com desenho de **cidade** — muralhas, construções, o castelo no meio — e o único ligado aos quatro lados, norte, sul, leste e oeste. Se o doutor desenhou o mapa a partir de onde estava, ele colocou a Terra no centro, como todo mapa medieval fazia: o centro é onde o desenhista está.
+
+*Alius planeta qui visibilis dici potest medallio inferius ad dextram est: etiam aedificia habet, urbem cum viis et stellam pictam iuxta. Solum praeter centrale signum habitationis et astrum notatum habet. In lectione nostra hic Mars est: mundus nominis "mars" in Piscibus scripti, planeta ruber quem quilibet illius aetatis oculo nudo in caelo nocturno videbat, sine telescopio. Duo medalliones caerulei stellae forma, supra et infra in medio, soles essent — centra energiae duorum systematum principalium, portae maiores, non planetae.*
+
+O outro planeta que dá para dizer **visível** é o medalhão de **baixo, à direita**: ele também tem construções, parece uma cidade com ruas e uma **estrela desenhada** ao lado. É o único além do centro com sinal de ocupação e um astro marcado. Na nossa leitura, esse é **Marte**: o mundo do "mars" escrito em Peixes, o planeta vermelho que qualquer pessoa da época via a olho nu no céu da noite, sem telescópio. Os dois medalhões azuis em forma de estrela, em cima e embaixo no meio, seriam os **sóis** — os centros de energia dos dois sistemas principais, portais maiores, não planetas.
+
+*Ita mappa fit: Terra in centro, Mars in angulo cum urbe et stella, duo soles caerulei ut axes, et quinque alii mundi circum — novem mundi, unus eorum noster.*
+
+Então o mapa fica: Terra no centro, Marte num canto com cidade e estrela, dois sóis azuis como eixos, e os outros cinco mundos em volta — nove mundos, um deles o nosso.
+
+## XXXIII. Qui primus intellexit scientiam abstulit · Quem entendeu primeiro levou o conhecimento
+
+*Liber hodie 102 folia habet, sed numeratio antiqua usque ad 116 currit. Quattuordecim folia desunt: f12, f59–64, f74, f91–92, f97–98 et f109–110, omnia iam perdita cum Wilfridus Voynich librum anno 1912 emit. Et duo folia singillatim excisa sunt — folium 12 et folium 74, statim post zodiacum et ante mulieres in cuniculis — vestigiis sectionis in ligatura manentibus. Aliae perditiones fasciculi integri sunt, quod temporis damnum esse potest; folium autem singillatim cultello excisum electio est.*
+
+O livro hoje tem **102 folhas**, mas a numeração antiga vai até 116. Faltam **14 folhas**: f12, f59–64, f74, f91–92, f97–98 e f109–110, tudo já sumido quando Wilfrid Voynich comprou o livro em 1912. E **duas folhas foram cortadas individualmente** — o fólio 12 e o fólio 74, logo depois do zodíaco e antes das mulheres nos túneis — restando os toquinhos do corte na encadernação. As outras perdas são cadernos inteiros, o que pode ser dano do tempo; mas folha cortada uma a uma, com estilete, é escolha.
+
+*Suppositio: aliquis, aliquo saeculo, codicem spectavit et intellexit quid in manibus haberet — non omnia, sed satis. Et fecit quod qui intellegit facit: folia quae importabant eripuit. Platformam energiae, menses hiemis, folia quae in aliis sectionibus desunt. Quod nobis mansit liber sine clavibus est: mappa sine esca, calendarium sine fine, operatio sine fonte.*
+
+Suposição: alguém, em algum século, olhou para o códice e entendeu o que tinha nas mãos — não tudo, mas o suficiente. E fez o que quem entende faz: arrancou as folhas que importavam. A plataforma de energia, os meses do inverno, os fólios que faltam nas outras seções. O que sobrou para nós é o livro **sem as chaves**: mapa sem combustível, calendário sem o fim, operação sem a fonte.
+
+*Ideo nemo usque hodie legit. Non sola scriptura deest — pars deest quae cetera explicabat. Qui abstulit, partem abstulit quae librum operari faciebat. Cetera mysterium bibliothecae facta sunt: plantae compositae, mulieres in cuniculis, novem medalliones quos nemo legere scit. Qui primus intellexit scientiam abstulit — et sectionem ut subscriptionem reliquit.*
+
+Por isso ninguém decifra até hoje. Não é só a escrita que falta — falta o pedaço que explicava o resto. Quem levou, levou justamente a parte que fazia o livro funcionar. O resto virou mistério de biblioteca: plantas compostas, mulheres nos túneis, nove medalhões que ninguém sabe ler. Quem entendeu primeiro **levou o conhecimento** — e deixou o corte como assinatura.
